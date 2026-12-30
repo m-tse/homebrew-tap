@@ -1,6 +1,6 @@
 cask "meridian" do
-  version "1.11.0"
-  sha256 "5d072a0e4d9f19661ef626f957b0afebf83d47d2be56ff7fd28d214d47200fac"
+  version "1.12.0"
+  sha256 "cc60b4a92ef8719ed8c2ea576f72a053f2d362f86b510dbd0f7df7a068b67057"
 
   url "https://github.com/m-tse/Meridian/releases/download/v#{version}/Meridian-#{version}.zip"
   name "Meridian"
